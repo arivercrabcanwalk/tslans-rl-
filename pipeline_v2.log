@@ -1,0 +1,146 @@
+=== [SC01-v2] Building Linux x86_64 native kernels (with OpenMP & strict IEEE-754) ===
+=== [SC01-v2] Environment & SHA256 Snapshot ===
+jupyter-70yu96s0tfe6fwcr
+Linux jupyter-70yu96s0tfe6fwcr 5.15.0-161-generic #171-Ubuntu SMP Sat Oct 11 08:17:01 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+PyTorch: 2.12.1+cu130 NumPy: 2.4.4 SciPy: 1.18.1
+19e23c21801aec021b2d5105a95e8916f86dbbc6cd90ba8c81be12f7fc65ecb7  native/libenvkernel_v2.so
+2657d2f7a9f0b00e0710cdeef1f217f23a69d0cdd81523caca81dac88ef99e5c  native/libr6kernel.so
+008f8267bfe76a07c40d599457cd04c314fea781499b80dc0737ee6e41e8d3ea  data/TEST_MANIFEST.json
+=== [SC01-v2] Phase 1: Concurrent Batched POMO Training of Calm-RL v2 & Wind-RL v2 ===
+--- Calm-RL v2 Training Finished ---
+[TrainV2 wind=False] step  450/700 | val_pomo16=608.811 (best=608.811) | lr=0.00056 | 373.3s *BEST*
+[TrainV2 wind=False] step  500/700 | val_pomo16=609.275 (best=608.811) | lr=0.00041 | 419.2s
+[TrainV2 wind=False] step  550/700 | val_pomo16=607.508 (best=607.508) | lr=0.00029 | 467.3s *BEST*
+[TrainV2 wind=False] step  600/700 | val_pomo16=609.088 (best=607.508) | lr=0.00020 | 515.5s
+[TrainV2 wind=False] step  650/700 | val_pomo16=608.352 (best=607.508) | lr=0.00014 | 561.9s
+[TrainV2 wind=False] step  700/700 | val_pomo16=607.421 (best=607.421) | lr=0.00012 | 607.7s *BEST*
+--- Wind-RL v2 Training Finished ---
+[TrainV2 wind=True] step  400/650 | val_pomo16=1005.023 (best=1005.023) | lr=0.00062 | 679.8s *BEST*
+[TrainV2 wind=True] step  450/650 | val_pomo16=1006.236 (best=1005.023) | lr=0.00046 | 769.5s
+[TrainV2 wind=True] step  500/650 | val_pomo16=1005.804 (best=1005.023) | lr=0.00032 | 860.4s
+[TrainV2 wind=True] step  550/650 | val_pomo16=1000.170 (best=1000.170) | lr=0.00021 | 947.2s *BEST*
+[TrainV2 wind=True] step  600/650 | val_pomo16=999.434 (best=999.434) | lr=0.00014 | 1036.8s *BEST*
+[TrainV2 wind=True] step  650/650 | val_pomo16=1000.426 (best=999.434) | lr=0.00012 | 1127.5s
+=== [SC01-v2] Phase 2: 120-Map x 5-Seed Official Calm-Air Benchmark (1,200 Runs) ===
+Running v2 Calm-120 benchmark across 120 maps x 5 seeds with 36 workers...
+  Completed 20/120 maps (31.3s)
+  Completed 40/120 maps (57.6s)
+  Completed 60/120 maps (77.8s)
+  Completed 80/120 maps (136.0s)
+  Completed 100/120 maps (191.6s)
+  Completed 120/120 maps (292.8s)
+
+=== V2 CALM-120 GROUP SUMMARY (12 GROUPS x 10 MAPS x 5 SEEDS) ===
+ Group | PaperAvg | PaperBst | P2IG_Avg |    RL_v1 |    RL_v2 |   Hyb_v1 |   Hyb_v2 | HybV2_Bst
+  3_10 |   146.34 |   146.28 |   146.61 |   148.08 |   146.44 |   146.44 |   146.25 |    146.25
+  3_15 |   183.43 |   183.30 |   183.55 |   186.09 |   183.81 |   183.44 |   183.38 |    183.34
+  3_20 |   228.86 |   228.80 |   228.97 |   233.18 |   228.84 |   228.82 |   228.46 |    228.46
+  4_20 |   245.03 |   244.73 |   245.05 |   248.72 |   245.55 |   244.74 |   244.63 |    244.63
+  4_25 |   286.76 |   286.44 |   286.90 |   292.11 |   286.86 |   286.61 |   285.97 |    285.97
+  4_30 |   321.86 |   321.40 |   322.10 |   328.67 |   322.58 |   321.87 |   321.34 |    321.28
+  5_35 |   386.64 |   385.98 |   387.20 |   395.05 |   386.88 |   386.24 |   385.09 |    385.05
+  6_50 |   517.49 |   516.79 |   519.60 |   529.48 |   519.80 |   518.12 |   516.00 |    515.92
+  7_65 |   616.39 |   614.97 |   620.32 |   631.70 |   621.17 |   618.01 |   614.06 |    613.88
+  8_80 |   737.32 |   736.12 |   740.67 |   755.89 |   740.12 |   736.94 |   733.15 |    732.81
+  9_95 |   813.29 |   810.35 |   819.63 |   832.09 |   815.42 |   813.67 |   805.27 |    804.47
+10_110 |  1008.38 |  1005.68 |  1015.15 |  1041.53 |  1015.37 |  1011.26 |  1002.83 |   1002.02
+----------------------------------------------------------------------------------------------------
+OVERALL|   457.65 |   456.74 |   459.64 |   468.55 |   459.40 |   458.01 |   455.54 |    455.34
+Hyb v2 Group wins vs P2IG: 12/12 | vs Paper Avg: 12/12 | Pure RL v2 Group wins vs P2IG: 6/12 | Map wins vs P2IG: 120/120
+=== [SC01-v2] Phase 3: High-Density Dynamic-Wind (30 Maps) + Gust + Density Sweep (30 Maps) ===
+
+=== Running v2 30 Formal High-Density Wind Instances (36 workers) ===
+  [ 1/30]   8_120_8: CalmTS(w=0)= 931.50 | CalmTS(wind)= 966.65 | WindTS= 915.86 | WindRL_v2= 914.47 | WindHyb_v2= 906.87 (gust_swaps=0)
+  [ 2/30]   8_120_5: CalmTS(w=0)= 983.01 | CalmTS(wind)= 999.51 | WindTS= 989.72 | WindRL_v2= 979.79 | WindHyb_v2= 968.57 (gust_swaps=0)
+  [ 3/30]   8_120_2: CalmTS(w=0)= 982.32 | CalmTS(wind)= 995.26 | WindTS= 974.54 | WindRL_v2= 967.98 | WindHyb_v2= 952.43 (gust_swaps=0)
+  [ 4/30]   8_120_4: CalmTS(w=0)= 983.55 | CalmTS(wind)=1004.32 | WindTS= 986.85 | WindRL_v2= 977.71 | WindHyb_v2= 965.49 (gust_swaps=0)
+  [ 5/30]  10_150_8: CalmTS(w=0)=1217.36 | CalmTS(wind)=1238.31 | WindTS=1215.92 | WindRL_v2=1209.09 | WindHyb_v2=1186.04 (gust_swaps=0)
+  [ 6/30]   8_120_1: CalmTS(w=0)= 958.64 | CalmTS(wind)= 976.80 | WindTS= 940.25 | WindRL_v2= 936.12 | WindHyb_v2= 927.14 (gust_swaps=0)
+  [ 7/30]   8_120_9: CalmTS(w=0)= 923.35 | CalmTS(wind)= 945.94 | WindTS= 953.62 | WindRL_v2= 904.08 | WindHyb_v2= 896.42 (gust_swaps=0)
+  [ 8/30]   8_120_7: CalmTS(w=0)= 927.00 | CalmTS(wind)= 952.67 | WindTS= 938.94 | WindRL_v2= 913.12 | WindHyb_v2= 902.32 (gust_swaps=0)
+  [ 9/30]  8_120_10: CalmTS(w=0)= 923.54 | CalmTS(wind)= 937.72 | WindTS= 929.59 | WindRL_v2= 904.29 | WindHyb_v2= 891.48 (gust_swaps=0)
+  [10/30]   8_120_3: CalmTS(w=0)= 934.98 | CalmTS(wind)= 950.15 | WindTS= 924.53 | WindRL_v2= 928.28 | WindHyb_v2= 914.89 (gust_swaps=0)
+  [11/30]   8_120_6: CalmTS(w=0)= 944.94 | CalmTS(wind)= 964.13 | WindTS= 931.92 | WindRL_v2= 934.71 | WindHyb_v2= 922.58 (gust_swaps=0)
+  [12/30]  10_150_5: CalmTS(w=0)=1226.17 | CalmTS(wind)=1234.51 | WindTS=1245.05 | WindRL_v2=1209.33 | WindHyb_v2=1191.66 (gust_swaps=0)
+  [13/30] 10_150_10: CalmTS(w=0)=1216.30 | CalmTS(wind)=1232.68 | WindTS=1216.04 | WindRL_v2=1200.83 | WindHyb_v2=1184.02 (gust_swaps=0)
+  [14/30]  10_150_2: CalmTS(w=0)=1213.22 | CalmTS(wind)=1230.63 | WindTS=1197.97 | WindRL_v2=1203.91 | WindHyb_v2=1185.80 (gust_swaps=0)
+  [15/30]  12_180_1: CalmTS(w=0)=1455.97 | CalmTS(wind)=1491.53 | WindTS=1443.02 | WindRL_v2=1440.15 | WindHyb_v2=1423.09 (gust_swaps=0)
+  [16/30] 12_180_10: CalmTS(w=0)=1423.42 | CalmTS(wind)=1440.40 | WindTS=1440.67 | WindRL_v2=1411.89 | WindHyb_v2=1390.45 (gust_swaps=0)
+  [17/30]  12_180_5: CalmTS(w=0)=1481.19 | CalmTS(wind)=1524.67 | WindTS=1468.43 | WindRL_v2=1449.55 | WindHyb_v2=1433.42 (gust_swaps=0)
+  [18/30]  10_150_3: CalmTS(w=0)=1169.63 | CalmTS(wind)=1182.09 | WindTS=1172.09 | WindRL_v2=1151.91 | WindHyb_v2=1135.31 (gust_swaps=0)
+  [19/30]  10_150_1: CalmTS(w=0)=1157.33 | CalmTS(wind)=1172.47 | WindTS=1174.65 | WindRL_v2=1143.41 | WindHyb_v2=1129.90 (gust_swaps=0)
+  [20/30]  12_180_3: CalmTS(w=0)=1467.27 | CalmTS(wind)=1481.12 | WindTS=1466.11 | WindRL_v2=1427.92 | WindHyb_v2=1406.88 (gust_swaps=0)
+  [21/30]  10_150_7: CalmTS(w=0)=1175.41 | CalmTS(wind)=1200.64 | WindTS=1167.15 | WindRL_v2=1154.16 | WindHyb_v2=1140.37 (gust_swaps=0)
+  [22/30]  12_180_9: CalmTS(w=0)=1446.27 | CalmTS(wind)=1464.56 | WindTS=1472.59 | WindRL_v2=1431.19 | WindHyb_v2=1410.97 (gust_swaps=0)
+  [23/30]  10_150_6: CalmTS(w=0)=1155.45 | CalmTS(wind)=1187.43 | WindTS=1170.75 | WindRL_v2=1140.05 | WindHyb_v2=1123.81 (gust_swaps=0)
+  [24/30]  10_150_4: CalmTS(w=0)=1183.84 | CalmTS(wind)=1217.29 | WindTS=1172.31 | WindRL_v2=1157.32 | WindHyb_v2=1143.71 (gust_swaps=0)
+  [25/30]  12_180_6: CalmTS(w=0)=1407.87 | CalmTS(wind)=1428.97 | WindTS=1392.26 | WindRL_v2=1390.61 | WindHyb_v2=1365.90 (gust_swaps=0)
+  [26/30]  10_150_9: CalmTS(w=0)=1186.51 | CalmTS(wind)=1211.80 | WindTS=1180.98 | WindRL_v2=1158.32 | WindHyb_v2=1146.65 (gust_swaps=0)
+  [27/30]  12_180_8: CalmTS(w=0)=1426.14 | CalmTS(wind)=1460.96 | WindTS=1401.18 | WindRL_v2=1396.74 | WindHyb_v2=1377.86 (gust_swaps=0)
+  [28/30]  12_180_4: CalmTS(w=0)=1420.24 | CalmTS(wind)=1440.24 | WindTS=1427.26 | WindRL_v2=1389.85 | WindHyb_v2=1367.90 (gust_swaps=0)
+  [29/30]  12_180_7: CalmTS(w=0)=1404.51 | CalmTS(wind)=1424.33 | WindTS=1407.50 | WindRL_v2=1378.06 | WindHyb_v2=1357.99 (gust_swaps=0)
+  [30/30]  12_180_2: CalmTS(w=0)=1422.32 | CalmTS(wind)=1464.28 | WindTS=1438.74 | WindRL_v2=1412.25 | WindHyb_v2=1390.63 (gust_swaps=0)
+
+=== V2 HIGH-DENSITY WIND SUMMARY BY GROUP (WITH V1 COMPARISON) ===
+Group  8_120 | CalmTS(w=0)= 949.28 | CalmTS(wind)= 969.32 | WindTS= 948.58 | WindRL: v1= 965.22 -> v2= 936.06 | WindHyb: v1= 934.57 -> v2= 924.82 | TUR= 82.2%
+Group 10_150 | CalmTS(w=0)=1190.12 | CalmTS(wind)=1210.78 | WindTS=1191.29 | WindRL: v1=1209.39 -> v2=1172.83 | WindHyb: v1=1166.97 -> v2=1156.73 | TUR= 82.0%
+Group 12_180 | CalmTS(w=0)=1435.52 | CalmTS(wind)=1462.11 | WindTS=1435.78 | WindRL: v1=1472.51 -> v2=1412.82 | WindHyb: v1=1419.82 -> v2=1392.51 | TUR= 81.1%
+
+=== Running v2 30 Target-Density Sweep Instances (36 workers) ===
+
+=== V2 DENSITY SWEEP SUMMARY ===
+  Targets= 30 | CalmTS(w=0)= 348.56 | CalmTS(wind)= 354.53 | CalmRL_v2(wind)= 350.22 | WindRL_v2= 347.18 | WindRL-TSALNS_v2= 344.45
+  Targets= 60 | CalmTS(w=0)= 581.49 | CalmTS(wind)= 593.89 | CalmRL_v2(wind)= 587.55 | WindRL_v2= 575.77 | WindRL-TSALNS_v2= 568.89
+  Targets= 90 | CalmTS(w=0)= 800.50 | CalmTS(wind)= 814.08 | CalmRL_v2(wind)= 811.19 | WindRL_v2= 793.87 | WindRL-TSALNS_v2= 781.86
+  Targets=120 | CalmTS(w=0)= 978.59 | CalmTS(wind)= 994.06 | CalmRL_v2(wind)= 994.05 | WindRL_v2= 969.20 | WindRL-TSALNS_v2= 955.58
+  Targets=150 | CalmTS(w=0)=1174.26 | CalmTS(wind)=1197.88 | CalmRL_v2(wind)=1188.62 | WindRL_v2=1158.00 | WindRL-TSALNS_v2=1142.78
+  Targets=180 | CalmTS(w=0)=1354.94 | CalmTS(wind)=1387.88 | CalmRL_v2(wind)=1379.02 | WindRL_v2=1332.11 | WindRL-TSALNS_v2=1313.68
+
+All v2 wind experiments completed in 359.3s!
+=== [SC01-v2] Phase 4: Standalone Zero-Tolerance Witness Audit & v1-vs-v2 Figures ===
+V2 GLOBAL AUDIT RECEIPT: {
+  "version": "v2",
+  "total_witnesses_audited": 360,
+  "zero_tolerance_errors": [],
+  "all_strictly_feasible": true,
+  "max_coverage_excess_m": -0.7336775892363221,
+  "max_battery_excess": -2.0032650819179487e-05,
+  "max_duration_excess_min": -100.49740989563753
+}
+V1 VS V2 COMPARISON: {
+  "calm_120": {
+    "pure_rl_v2_mean": 459.4037731560455,
+    "pure_rl_v2_best_mean": 458.950022061694,
+    "rl_tsalns_v2_mean": 455.53741535577944,
+    "rl_tsalns_v2_best_mean": 455.34110899168206,
+    "p2_improveguard_mean": 459.6440210157322,
+    "paper_table1_avg_mean": 457.64916666666664,
+    "paper_table1_best_mean": 456.7366666666667,
+    "p_hyb_v2_lt_p2ig": 1.365563378295105e-19,
+    "p_hyb_v2_lt_paper": 1.3819523822890454e-15,
+    "pure_rl_v1_mean": 468.5481489441578,
+    "rl_tsalns_v1_mean": 458.01400185759934,
+    "p_pure_v2_lt_v1": 1.2362657967019047e-21,
+    "p_hyb_v2_lt_v1": 9.109901750396314e-19
+  },
+  "wind_hd_30": {
+    "wind_rl_v2_mean": 1173.9027021862023,
+    "wind_rl_tsalns_v2_mean": 1158.0178678876975,
+    "calm_tsalns_w0_mean": 1191.6399903906977,
+    "calm_tsalns_in_wind_mean": 1214.0687601770283,
+    "wind_tsalns_mean": 1191.883225707753,
+    "tur_wind_rl_v2_pct": 76.34017872642278,
+    "tur_wind_rl_tsalns_v2_pct": 81.7625668328363,
+    "true_gust_total_swaps_wind_rl_v2": 0,
+    "true_gust_total_swaps_wind_hyb_v2": 0,
+    "p_wind_rl_v2_lt_wind_tsalns": 1.5739351511001587e-07,
+    "p_wind_rl_v2_lt_calm_tsalns_w0": 9.313225746154785e-10,
+    "p_wind_hyb_v2_lt_calm_tsalns_w0": 9.313225746154785e-10,
+    "wind_rl_v1_mean": 1215.7075153469827,
+    "wind_rl_tsalns_v1_mean": 1173.7883428721136,
+    "p_wind_rl_v2_lt_v1": 9.313225746154785e-10,
+    "p_wind_hyb_v2_lt_v1": 9.313225746154785e-10
+  }
+}
+Generated v2 figures in /root/rivermind-data/wind_rl_lrphsd_v2/figures
+=== [SC01-v2] ALL V2 PIPELINE PHASES COMPLETED SUCCESSFULLY ===

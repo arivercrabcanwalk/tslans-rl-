@@ -1,0 +1,20 @@
+{
+  "version": "v4.2",
+  "tolerance": 0.0,
+  "total_witnesses_audited": 2446,
+  "per_suite_counts": {
+    "B1_Calm120": 960,
+    "B2_DensitySweep": 240,
+    "B2_WindHD": 510,
+    "B3a_Bft34": 240,
+    "B3b_Bft56": 240,
+    "B4a_OOD_Wind": 160,
+    "B4b_OOD_Large": 96
+  },
+  "zero_tolerance_errors": [],
+  "all_strictly_feasible": true,
+  "max_coverage_excess_m": -0.13227589946563967,
+  "max_battery_excess": -4.327158934946951e-06,
+  "max_duration_excess_min": -5.803078470874482,
+  "max_cost_parity_diff": 4.547473508864641e-13
+}

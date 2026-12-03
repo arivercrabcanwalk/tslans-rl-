@@ -1,0 +1,16 @@
+# Compiled native shared libraries & object files (rebuild via gcc/cc)
+*.so
+*.dylib
+*.dll
+*.o
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# macOS / OS metadata
+.DS_Store
+._*
+Thumbs.db

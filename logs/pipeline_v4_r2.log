@@ -1,0 +1,324 @@
+=== [V4.2-Final] Compiling libalns_v4.so (ZERO -fopenmp) ===
+=== [V4.2-Final] Verifying Linux Gate 4 ===
+
+================ GATE 4: Anti-Reward-Hacking ================
+  100 no-op micro-steps cumulative reward = -2.027289 (< 0.0) | 100 rejected micro-steps cumulative reward = -1.998779 (< 0.0)
+GATE 4 PASSED (No-op & rejected micro-steps strictly penalized).
+
+OVERALL RESULT: ALL SELECTED GATES PASSED ([4])!
+=== [V4.2-Final] Training 4 Equal-Budget High-Throughput Semi-MDP PPO Policies (160 updates each) ===
+
+====================================================================
+ [V4.2 PPO Trainer] mode=full | updates=160 x 4116 steps | workers=28 | learner_threads=4 | val_budget=1500ms
+====================================================================
+  [Val upd=  0] mean_cost= 708.296 | ctrl=283.296 | rel_imp=21.00% | infer=11.31% | regimes={'calm': 711.57, 'w_dyn': 706.63, 'bft34': 703.16, 'bft56': 710.19}
+  [Upd   1/160 | stg=0] steps=    4116 | r=+0.1655 | ep_imp=14.38% | ent=1.796 | vloss=2.541 | kl=0.0067 | lr=3.0e-04 | 7.04s
+  [Upd  10/160 | stg=0] steps=   41160 | r=+0.2688 | ep_imp=14.43% | ent=2.085 | vloss=0.906 | kl=0.0080 | lr=3.0e-04 | 5.48s
+  [Upd  20/160 | stg=0] steps=   82320 | r=+0.2313 | ep_imp= 9.64% | ent=2.028 | vloss=0.023 | kl=0.0061 | lr=2.9e-04 | 5.12s
+  [Val upd= 20] mean_cost= 705.796 (best= 705.796) | ctrl=280.796 | rel_imp=21.49% | infer=9.28% *BEST*
+  [Upd  30/160 | stg=0] steps=  123480 | r=+0.3032 | ep_imp=12.09% | ent=1.604 | vloss=0.029 | kl=0.0058 | lr=2.8e-04 | 5.35s
+  [Upd  40/160 | stg=0] steps=  164640 | r=+0.2632 | ep_imp=10.08% | ent=1.589 | vloss=0.006 | kl=0.0042 | lr=2.6e-04 | 5.30s
+  [Val upd= 40] mean_cost= 706.105 (best= 705.796) | ctrl=281.105 | rel_imp=21.40% | infer=8.34%
+  [Upd  50/160 | stg=1] steps=  205800 | r=+0.2359 | ep_imp= 9.74% | ent=1.564 | vloss=0.049 | kl=0.0049 | lr=2.4e-04 | 6.70s
+  [Upd  60/160 | stg=1] steps=  246960 | r=+0.3099 | ep_imp=10.53% | ent=1.464 | vloss=0.311 | kl=0.0048 | lr=2.2e-04 | 7.71s
+  [Val upd= 60] mean_cost= 704.835 (best= 704.835) | ctrl=279.835 | rel_imp=21.65% | infer=7.52% *BEST*
+  [Upd  70/160 | stg=1] steps=  288120 | r=+0.2594 | ep_imp=12.02% | ent=1.241 | vloss=0.172 | kl=0.0037 | lr=1.9e-04 | 6.82s
+  [Upd  80/160 | stg=1] steps=  329280 | r=+0.2693 | ep_imp=13.05% | ent=1.316 | vloss=0.021 | kl=0.0069 | lr=1.7e-04 | 6.27s
+  [Val upd= 80] mean_cost= 704.588 (best= 704.588) | ctrl=279.588 | rel_imp=21.80% | infer=7.69% *BEST*
+  [Upd  90/160 | stg=1] steps=  370440 | r=+0.2722 | ep_imp= 9.83% | ent=1.117 | vloss=0.068 | kl=0.0028 | lr=1.4e-04 | 6.23s
+  [Upd 100/160 | stg=1] steps=  411600 | r=+0.2150 | ep_imp=14.80% | ent=1.491 | vloss=0.086 | kl=0.0025 | lr=1.2e-04 | 6.07s
+  [Val upd=100] mean_cost= 704.217 (best= 704.217) | ctrl=279.217 | rel_imp=21.86% | infer=7.44% *BEST*
+  [Upd 110/160 | stg=1] steps=  452760 | r=+0.2311 | ep_imp=13.90% | ent=1.403 | vloss=0.009 | kl=0.0021 | lr=9.2e-05 | 6.86s
+  [Upd 120/160 | stg=2] steps=  493920 | r=+0.2671 | ep_imp=10.33% | ent=1.384 | vloss=0.032 | kl=0.0017 | lr=7.1e-05 | 8.00s
+  [Val upd=120] mean_cost= 703.917 (best= 703.917) | ctrl=278.917 | rel_imp=21.85% | infer=7.09% *BEST*
+  [Upd 130/160 | stg=2] steps=  535080 | r=+0.2115 | ep_imp=12.13% | ent=1.089 | vloss=0.025 | kl=0.0035 | lr=5.4e-05 | 6.86s
+  [Upd 140/160 | stg=2] steps=  576240 | r=+0.2349 | ep_imp=12.71% | ent=1.308 | vloss=0.026 | kl=0.0008 | lr=4.1e-05 | 6.68s
+  [Val upd=140] mean_cost= 703.118 (best= 703.118) | ctrl=278.118 | rel_imp=22.02% | infer=7.30% *BEST*
+  [Upd 150/160 | stg=2] steps=  617400 | r=+0.2142 | ep_imp=10.56% | ent=1.171 | vloss=0.040 | kl=0.0017 | lr=3.3e-05 | 7.06s
+  [Upd 160/160 | stg=2] steps=  658560 | r=+0.2121 | ep_imp=17.18% | ent=1.177 | vloss=0.008 | kl=0.0018 | lr=3.0e-05 | 6.23s
+  [Val upd=160] mean_cost= 702.288 (best= 702.288) | ctrl=277.288 | rel_imp=22.20% | infer=7.55% *BEST*
+  [DONE full] best_val_cost=702.288 @ upd=160 in 1079.6s -> /root/rivermind-data/wind_rl_lrphsd_v4/checkpoints/actor_v4_full.bin
+
+====================================================================
+ [V4.2 PPO Trainer] mode=op_only | updates=160 x 4116 steps | workers=28 | learner_threads=4 | val_budget=1500ms
+====================================================================
+  [Val upd=  0] mean_cost= 708.319 | ctrl=283.319 | rel_imp=21.02% | infer=10.50% | regimes={'calm': 711.19, 'w_dyn': 705.53, 'bft34': 702.66, 'bft56': 712.46}
+  [Upd   1/160 | stg=0] steps=    4116 | r=+0.1795 | ep_imp=17.37% | ent=2.163 | vloss=1.139 | kl=0.0074 | lr=3.0e-04 | 3.75s
+  [Upd  10/160 | stg=0] steps=   41160 | r=+0.1797 | ep_imp= 9.42% | ent=1.779 | vloss=0.070 | kl=0.0095 | lr=3.0e-04 | 2.23s
+  [Upd  20/160 | stg=0] steps=   82320 | r=+0.2685 | ep_imp=12.81% | ent=1.527 | vloss=1.821 | kl=0.0094 | lr=2.9e-04 | 3.29s
+  [Val upd= 20] mean_cost= 704.609 (best= 704.609) | ctrl=279.609 | rel_imp=21.79% | infer=8.72% *BEST*
+  [Upd  30/160 | stg=0] steps=  123480 | r=+0.2619 | ep_imp=11.62% | ent=1.823 | vloss=0.021 | kl=0.0073 | lr=2.8e-04 | 2.57s
+  [Upd  40/160 | stg=0] steps=  164640 | r=+0.2580 | ep_imp=11.92% | ent=1.766 | vloss=0.022 | kl=0.0063 | lr=2.6e-04 | 3.75s
+  [Val upd= 40] mean_cost= 704.648 (best= 704.609) | ctrl=279.648 | rel_imp=21.78% | infer=9.10%
+  [Upd  50/160 | stg=1] steps=  205800 | r=+0.2281 | ep_imp=10.45% | ent=1.607 | vloss=0.022 | kl=0.0034 | lr=2.4e-04 | 3.68s
+  [Upd  60/160 | stg=1] steps=  246960 | r=+0.2415 | ep_imp=15.08% | ent=1.432 | vloss=0.021 | kl=0.0048 | lr=2.2e-04 | 4.17s
+  [Val upd= 60] mean_cost= 703.404 (best= 703.404) | ctrl=278.404 | rel_imp=22.01% | infer=8.72% *BEST*
+  [Upd  70/160 | stg=1] steps=  288120 | r=+0.2469 | ep_imp=12.02% | ent=1.597 | vloss=0.028 | kl=0.0041 | lr=1.9e-04 | 3.52s
+  [Upd  80/160 | stg=1] steps=  329280 | r=+0.1993 | ep_imp=10.32% | ent=1.328 | vloss=0.044 | kl=0.0048 | lr=1.7e-04 | 2.60s
+  [Val upd= 80] mean_cost= 702.779 (best= 702.779) | ctrl=277.779 | rel_imp=22.10% | infer=8.78% *BEST*
+  [Upd  90/160 | stg=1] steps=  370440 | r=+0.2258 | ep_imp=16.73% | ent=1.746 | vloss=0.348 | kl=0.0028 | lr=1.4e-04 | 3.47s
+  [Upd 100/160 | stg=1] steps=  411600 | r=+0.2060 | ep_imp=18.05% | ent=1.179 | vloss=0.032 | kl=0.0018 | lr=1.2e-04 | 3.57s
+  [Val upd=100] mean_cost= 702.651 (best= 702.651) | ctrl=277.651 | rel_imp=22.14% | infer=7.95% *BEST*
+  [Upd 110/160 | stg=1] steps=  452760 | r=+0.2114 | ep_imp=12.79% | ent=1.187 | vloss=0.024 | kl=0.0017 | lr=9.2e-05 | 3.28s
+  [Upd 120/160 | stg=2] steps=  493920 | r=+0.2420 | ep_imp=11.53% | ent=1.391 | vloss=0.108 | kl=0.0032 | lr=7.1e-05 | 5.40s
+  [Val upd=120] mean_cost= 702.876 (best= 702.651) | ctrl=277.876 | rel_imp=22.09% | infer=8.10%
+  [Upd 130/160 | stg=2] steps=  535080 | r=+0.2179 | ep_imp=12.00% | ent=1.204 | vloss=0.089 | kl=0.0015 | lr=5.4e-05 | 4.05s
+  [Upd 140/160 | stg=2] steps=  576240 | r=+0.2228 | ep_imp=11.61% | ent=1.147 | vloss=0.028 | kl=0.0012 | lr=4.1e-05 | 4.05s
+  [Val upd=140] mean_cost= 702.760 (best= 702.651) | ctrl=277.760 | rel_imp=22.12% | infer=8.24%
+  [Upd 150/160 | stg=2] steps=  617400 | r=+0.2517 | ep_imp=11.41% | ent=1.103 | vloss=0.014 | kl=0.0019 | lr=3.3e-05 | 4.54s
+  [Upd 160/160 | stg=2] steps=  658560 | r=+0.2295 | ep_imp=11.87% | ent=1.246 | vloss=0.004 | kl=0.0012 | lr=3.0e-05 | 4.80s
+  [Val upd=160] mean_cost= 703.241 (best= 702.651) | ctrl=278.241 | rel_imp=22.03% | infer=8.31%
+  [DONE op_only] best_val_cost=702.651 @ upd=100 in 647.6s -> /root/rivermind-data/wind_rl_lrphsd_v4/checkpoints/actor_v4_op_only.bin
+
+====================================================================
+ [V4.2 PPO Trainer] mode=gamma0 | updates=160 x 4116 steps | workers=28 | learner_threads=4 | val_budget=1500ms
+====================================================================
+  [Val upd=  0] mean_cost= 708.135 | ctrl=283.135 | rel_imp=21.06% | infer=11.19% | regimes={'calm': 711.51, 'w_dyn': 708.2, 'bft34': 699.8, 'bft56': 711.34}
+  [Upd   1/160 | stg=0] steps=    4116 | r=+0.1507 | ep_imp=12.65% | ent=2.079 | vloss=0.437 | kl=0.0089 | lr=3.0e-04 | 7.05s
+  [Upd  10/160 | stg=0] steps=   41160 | r=+0.2730 | ep_imp=12.71% | ent=1.550 | vloss=0.179 | kl=0.0066 | lr=3.0e-04 | 5.63s
+  [Upd  20/160 | stg=0] steps=   82320 | r=+0.2882 | ep_imp=11.04% | ent=1.476 | vloss=0.008 | kl=0.0080 | lr=2.9e-04 | 6.23s
+  [Val upd= 20] mean_cost= 705.379 (best= 705.379) | ctrl=280.379 | rel_imp=21.59% | infer=8.76% *BEST*
+  [Upd  30/160 | stg=0] steps=  123480 | r=+0.2579 | ep_imp=10.13% | ent=1.232 | vloss=0.095 | kl=0.0088 | lr=2.8e-04 | 6.20s
+  [Upd  40/160 | stg=0] steps=  164640 | r=+0.2385 | ep_imp=13.46% | ent=1.425 | vloss=0.003 | kl=0.0053 | lr=2.6e-04 | 5.09s
+  [Val upd= 40] mean_cost= 704.548 (best= 704.548) | ctrl=279.548 | rel_imp=21.82% | infer=7.30% *BEST*
+  [Upd  50/160 | stg=1] steps=  205800 | r=+0.2564 | ep_imp=11.00% | ent=0.945 | vloss=0.064 | kl=0.0063 | lr=2.4e-04 | 8.36s
+  [Upd  60/160 | stg=1] steps=  246960 | r=+0.2516 | ep_imp=11.36% | ent=1.153 | vloss=0.003 | kl=0.0059 | lr=2.2e-04 | 6.42s
+  [Val upd= 60] mean_cost= 704.619 (best= 704.548) | ctrl=279.619 | rel_imp=21.74% | infer=10.52%
+  [Upd  70/160 | stg=1] steps=  288120 | r=+0.1863 | ep_imp=11.45% | ent=1.115 | vloss=0.019 | kl=0.0058 | lr=1.9e-04 | 5.40s
+  [Upd  80/160 | stg=1] steps=  329280 | r=+0.2220 | ep_imp=11.23% | ent=1.245 | vloss=0.003 | kl=0.0024 | lr=1.7e-04 | 6.13s
+  [Val upd= 80] mean_cost= 704.082 (best= 704.082) | ctrl=279.082 | rel_imp=21.86% | infer=10.04% *BEST*
+  [Upd  90/160 | stg=1] steps=  370440 | r=+0.2098 | ep_imp= 9.91% | ent=1.063 | vloss=0.068 | kl=0.0105 | lr=1.4e-04 | 6.71s
+  [Upd 100/160 | stg=1] steps=  411600 | r=+0.2160 | ep_imp=11.94% | ent=1.103 | vloss=0.017 | kl=0.0029 | lr=1.2e-04 | 6.24s
+  [Val upd=100] mean_cost= 703.073 (best= 703.073) | ctrl=278.073 | rel_imp=21.95% | infer=9.98% *BEST*
+  [Upd 110/160 | stg=1] steps=  452760 | r=+0.1939 | ep_imp=16.21% | ent=1.128 | vloss=0.034 | kl=0.0035 | lr=9.2e-05 | 6.02s
+  [Upd 120/160 | stg=2] steps=  493920 | r=+0.1834 | ep_imp= 6.83% | ent=1.446 | vloss=0.031 | kl=0.0026 | lr=7.1e-05 | 6.31s
+  [Val upd=120] mean_cost= 703.903 (best= 703.073) | ctrl=278.903 | rel_imp=21.91% | infer=10.34%
+  [Upd 130/160 | stg=2] steps=  535080 | r=+0.1978 | ep_imp=13.85% | ent=1.201 | vloss=0.007 | kl=0.0017 | lr=5.4e-05 | 7.28s
+  [Upd 140/160 | stg=2] steps=  576240 | r=+0.1752 | ep_imp=15.71% | ent=1.185 | vloss=0.033 | kl=0.0011 | lr=4.1e-05 | 5.81s
+  [Val upd=140] mean_cost= 703.695 (best= 703.073) | ctrl=278.695 | rel_imp=21.86% | infer=10.01%
+  [Upd 150/160 | stg=2] steps=  617400 | r=+0.1612 | ep_imp=10.28% | ent=1.123 | vloss=0.004 | kl=0.0018 | lr=3.3e-05 | 6.47s
+  [Upd 160/160 | stg=2] steps=  658560 | r=+0.1779 | ep_imp= 7.07% | ent=1.067 | vloss=0.136 | kl=0.0014 | lr=3.0e-05 | 5.76s
+  [Val upd=160] mean_cost= 703.474 (best= 703.073) | ctrl=278.474 | rel_imp=21.94% | infer=9.46%
+  [DONE gamma0] best_val_cost=703.073 @ upd=100 in 1057.3s -> /root/rivermind-data/wind_rl_lrphsd_v4/checkpoints/actor_v4_gamma0.bin
+
+====================================================================
+ [V4.2 PPO Trainer] mode=no_dr_cond | updates=160 x 4116 steps | workers=28 | learner_threads=4 | val_budget=1500ms
+====================================================================
+  [Val upd=  0] mean_cost= 707.968 | ctrl=282.968 | rel_imp=21.01% | infer=11.26% | regimes={'calm': 711.74, 'w_dyn': 707.21, 'bft34': 702.1, 'bft56': 708.94}
+  [Upd   1/160 | stg=0] steps=    4116 | r=+0.1553 | ep_imp=19.26% | ent=2.185 | vloss=1.007 | kl=0.0081 | lr=3.0e-04 | 6.90s
+  [Upd  10/160 | stg=0] steps=   41160 | r=+0.2236 | ep_imp= 9.32% | ent=1.749 | vloss=0.041 | kl=0.0066 | lr=3.0e-04 | 5.47s
+  [Upd  20/160 | stg=0] steps=   82320 | r=+0.2893 | ep_imp=13.79% | ent=1.622 | vloss=0.024 | kl=0.0050 | lr=2.9e-04 | 5.66s
+  [Val upd= 20] mean_cost= 706.308 (best= 706.308) | ctrl=281.308 | rel_imp=21.43% | infer=8.87% *BEST*
+  [Upd  30/160 | stg=0] steps=  123480 | r=+0.2810 | ep_imp=12.55% | ent=1.562 | vloss=0.044 | kl=0.0049 | lr=2.8e-04 | 4.86s
+  [Upd  40/160 | stg=0] steps=  164640 | r=+0.3044 | ep_imp=12.43% | ent=1.601 | vloss=0.904 | kl=0.0066 | lr=2.6e-04 | 5.53s
+  [Val upd= 40] mean_cost= 703.758 (best= 703.758) | ctrl=278.758 | rel_imp=21.94% | infer=8.69% *BEST*
+  [Upd  50/160 | stg=1] steps=  205800 | r=+0.2200 | ep_imp= 9.00% | ent=1.636 | vloss=0.819 | kl=0.0105 | lr=2.4e-04 | 6.64s
+  [Upd  60/160 | stg=1] steps=  246960 | r=+0.2084 | ep_imp=10.97% | ent=1.565 | vloss=0.032 | kl=0.0062 | lr=2.2e-04 | 6.38s
+  [Val upd= 60] mean_cost= 704.179 (best= 703.758) | ctrl=279.179 | rel_imp=21.87% | infer=8.99%
+  [Upd  70/160 | stg=1] steps=  288120 | r=+0.2201 | ep_imp=11.86% | ent=1.162 | vloss=0.046 | kl=0.0033 | lr=1.9e-04 | 6.60s
+  [Upd  80/160 | stg=1] steps=  329280 | r=+0.2772 | ep_imp=14.37% | ent=1.052 | vloss=0.087 | kl=0.0032 | lr=1.7e-04 | 7.23s
+  [Val upd= 80] mean_cost= 702.186 (best= 702.186) | ctrl=277.186 | rel_imp=22.23% | infer=8.64% *BEST*
+  [Upd  90/160 | stg=1] steps=  370440 | r=+0.2580 | ep_imp=12.67% | ent=1.336 | vloss=0.005 | kl=0.0037 | lr=1.4e-04 | 7.20s
+  [Upd 100/160 | stg=1] steps=  411600 | r=+0.2034 | ep_imp=12.61% | ent=1.323 | vloss=0.013 | kl=0.0030 | lr=1.2e-04 | 6.49s
+  [Val upd=100] mean_cost= 703.182 (best= 702.186) | ctrl=278.182 | rel_imp=22.06% | infer=8.68%
+  [Upd 110/160 | stg=1] steps=  452760 | r=+0.2139 | ep_imp=13.45% | ent=1.176 | vloss=0.095 | kl=0.0032 | lr=9.2e-05 | 6.31s
+  [Upd 120/160 | stg=2] steps=  493920 | r=+0.2259 | ep_imp=13.84% | ent=1.446 | vloss=0.026 | kl=0.0022 | lr=7.1e-05 | 7.39s
+  [Val upd=120] mean_cost= 703.243 (best= 702.186) | ctrl=278.243 | rel_imp=22.01% | infer=8.70%
+  [Upd 130/160 | stg=2] steps=  535080 | r=+0.2238 | ep_imp=15.07% | ent=1.171 | vloss=0.044 | kl=0.0013 | lr=5.4e-05 | 6.27s
+  [Upd 140/160 | stg=2] steps=  576240 | r=+0.2405 | ep_imp=15.33% | ent=1.257 | vloss=0.016 | kl=0.0009 | lr=4.1e-05 | 6.74s
+  [Val upd=140] mean_cost= 702.914 (best= 702.186) | ctrl=277.914 | rel_imp=22.12% | infer=8.53%
+  [Upd 150/160 | stg=2] steps=  617400 | r=+0.2718 | ep_imp=14.40% | ent=1.212 | vloss=0.038 | kl=0.0014 | lr=3.3e-05 | 6.99s
+  [Upd 160/160 | stg=2] steps=  658560 | r=+0.2138 | ep_imp=12.77% | ent=1.109 | vloss=0.053 | kl=0.0019 | lr=3.0e-05 | 6.25s
+  [Val upd=160] mean_cost= 701.936 (best= 701.936) | ctrl=276.936 | rel_imp=22.31% | infer=8.54% *BEST*
+  [DONE no_dr_cond] best_val_cost=701.936 @ upd=160 in 1078.4s -> /root/rivermind-data/wind_rl_lrphsd_v4/checkpoints/actor_v4_no_dr.bin
+=== [V4.2-Final] Running Full B1-B4 Equal-Wall-Clock Benchmarks & Ablations (36 cores) ===
+====================================================================
+ [V4.2 Benchmarks] suites=['b1', 'b2', 'b3', 'b4'] | workers=36 | quick=False
+ Actors: {'full': '/root/rivermind-data/wind_rl_lrphsd_v4/checkpoints/actor_v4_full.bin', 'op_only': '/root/rivermind-data/wind_rl_lrphsd_v4/checkpoints/actor_v4_op_only.bin', 'gamma0': '/root/rivermind-data/wind_rl_lrphsd_v4/checkpoints/actor_v4_gamma0.bin', 'no_dr': '/root/rivermind-data/wind_rl_lrphsd_v4/checkpoints/actor_v4_no_dr.bin'}
+ Tuned RW: {'rw_sigma1': 40.0, 'rw_sigma2': 15.0, 'rw_sigma3': 5.0, 'rw_decay': 0.2, 'rw_segment': 60} | Tuned MAB: {'mab_gamma': 0.99, 'mab_c_ucb': 1.2}
+====================================================================
+
+=== [B1 Official Calm-120] Submitting 960 pure-C jobs across 36 workers ===
+  [B1 Official Calm-120]   96/960 completed (23.6s)
+  [B1 Official Calm-120]  192/960 completed (46.1s)
+  [B1 Official Calm-120]  288/960 completed (64.2s)
+  [B1 Official Calm-120]  384/960 completed (86.4s)
+  [B1 Official Calm-120]  480/960 completed (108.8s)
+  [B1 Official Calm-120]  576/960 completed (165.8s)
+  [B1 Official Calm-120]  672/960 completed (216.1s)
+  [B1 Official Calm-120]  768/960 completed (309.7s)
+  [B1 Official Calm-120]  864/960 completed (402.1s)
+  [B1 Official Calm-120]  960/960 completed (499.2s)
+
+--- B1 Official Calm-120 Summary (Mean Across Groups) ---
+  Paper Table 1 Avg           :  457.649
+  Paper Table 1 Best          :  456.737
+  Author-Calm-C (Liu Iter)    :  459.031
+  Author-Calm-C (Eq Time)     :  458.074
+  URS-ALNS                    :  455.842
+  Tuned-RW-ALNS               :  455.591
+  Tuned-MAB-ALNS              :  455.821
+  MLP-GRU (Op-Only)           :  455.478
+  V4-ZeroShot                 :  455.540
+  V4-Full                     :  455.561
+
+=== [B2 Wind-HD 30 + Ablations + 2x2] Submitting 510 pure-C jobs across 36 workers ===
+  [B2 Wind-HD 30 + Ablations + 2x2]   51/510 completed (150.6s)
+  [B2 Wind-HD 30 + Ablations + 2x2]  102/510 completed (225.9s)
+  [B2 Wind-HD 30 + Ablations + 2x2]  153/510 completed (376.1s)
+  [B2 Wind-HD 30 + Ablations + 2x2]  204/510 completed (451.5s)
+  [B2 Wind-HD 30 + Ablations + 2x2]  255/510 completed (601.8s)
+  [B2 Wind-HD 30 + Ablations + 2x2]  306/510 completed (677.2s)
+  [B2 Wind-HD 30 + Ablations + 2x2]  357/510 completed (752.5s)
+  [B2 Wind-HD 30 + Ablations + 2x2]  408/510 completed (902.7s)
+  [B2 Wind-HD 30 + Ablations + 2x2]  459/510 completed (978.0s)
+  [B2 Wind-HD 30 + Ablations + 2x2]  510/510 completed (1128.2s)
+
+--- B2 Wind-HD 30 Summary (W_dyn, 15s Equal Wall-Clock) ---
+  calm_tsalns_in_wind   : Total= 1209.26 | Ctrl= 459.26 | Fly=207.32 | TUR= 49.8% | Inf=0.00%
+  author_wind_c         : Total= 1218.55 | Ctrl= 468.55 | Fly=189.93 | TUR= 68.6% | Inf=0.00%
+  urs                   : Total= 1167.85 | Ctrl= 417.85 | Fly=165.42 | TUR= 82.9% | Inf=0.26%
+  tuned_rw              : Total= 1163.55 | Ctrl= 413.55 | Fly=160.76 | TUR= 84.2% | Inf=0.14%
+  tuned_mab             : Total= 1166.79 | Ctrl= 416.79 | Fly=164.44 | TUR= 83.4% | Inf=0.25%
+  mlp_gru               : Total= 1160.82 | Ctrl= 410.82 | Fly=158.91 | TUR= 83.9% | Inf=0.81%
+  v4_zeroshot           : Total= 1157.37 | Ctrl= 407.37 | Fly=155.72 | TUR= 84.3% | Inf=1.46%
+  v4_full               : Total= 1157.29 | Ctrl= 407.29 | Fly=155.79 | TUR= 84.2% | Inf=1.44%
+  mab_no_matheur        : Total= 1173.61 | Ctrl= 423.61 | Fly=171.49 | TUR= 72.3% | Inf=0.34%
+  v4_no_matheur         : Total= 1165.61 | Ctrl= 415.61 | Fly=164.13 | TUR= 74.8% | Inf=1.59%
+  v4_no_l5              : Total= 1157.41 | Ctrl= 407.41 | Fly=155.88 | TUR= 84.6% | Inf=1.53%
+  v4_no_r4              : Total= 1166.39 | Ctrl= 416.39 | Fly=165.08 | TUR= 74.3% | Inf=1.66%
+  v4_no_r8              : Total= 1157.72 | Ctrl= 407.72 | Fly=156.35 | TUR= 84.6% | Inf=1.37%
+  v4_gamma0             : Total= 1160.32 | Ctrl= 410.32 | Fly=157.04 | TUR= 84.1% | Inf=0.85%
+  v4_no_dr_cond         : Total= 1160.52 | Ctrl= 410.52 | Fly=158.58 | TUR= 84.2% | Inf=1.03%
+  author_wind_c_c123    : Total= 1197.54 | Ctrl= 447.54 | Fly=192.21 | TUR= 67.4% | Inf=0.00%
+  v4_full_c123          : Total= 1157.00 | Ctrl= 407.00 | Fly=155.62 | TUR= 84.2% | Inf=1.43%
+
+=== [B2 Density Sweep 30] Submitting 240 pure-C jobs across 36 workers ===
+  [B2 Density Sweep 30]   24/240 completed (30.3s)
+  [B2 Density Sweep 30]   48/240 completed (60.4s)
+  [B2 Density Sweep 30]   72/240 completed (60.5s)
+  [B2 Density Sweep 30]   96/240 completed (90.6s)
+  [B2 Density Sweep 30]  120/240 completed (120.6s)
+  [B2 Density Sweep 30]  144/240 completed (121.0s)
+  [B2 Density Sweep 30]  168/240 completed (151.0s)
+  [B2 Density Sweep 30]  192/240 completed (180.9s)
+  [B2 Density Sweep 30]  216/240 completed (181.2s)
+  [B2 Density Sweep 30]  240/240 completed (211.2s)
+  [B3a_Bft34] Pre-verified 100% single-sortie feasibility across 30 maps (0 strawman violations).
+
+=== [B3a_Bft34] Submitting 240 pure-C jobs across 36 workers ===
+  [B3a_Bft34]   24/240 completed (45.3s)
+  [B3a_Bft34]   48/240 completed (90.4s)
+  [B3a_Bft34]   72/240 completed (90.6s)
+  [B3a_Bft34]   96/240 completed (135.6s)
+  [B3a_Bft34]  120/240 completed (180.7s)
+  [B3a_Bft34]  144/240 completed (181.1s)
+  [B3a_Bft34]  168/240 completed (225.9s)
+  [B3a_Bft34]  192/240 completed (271.0s)
+  [B3a_Bft34]  216/240 completed (271.3s)
+  [B3a_Bft34]  240/240 completed (316.2s)
+
+--- B3a_Bft34 Summary (15s Equal Wall-Clock) ---
+  calm_tsalns_in_wind   : Total= 1218.10 | Ctrl= 468.10 | Fly=215.91 | Swaps= 6.6 | TUR= 50.2%
+  author_wind_c         : Total= 1220.34 | Ctrl= 470.34 | Fly=191.15 | Swaps= 0.0 | TUR= 70.5%
+  urs                   : Total= 1168.29 | Ctrl= 418.29 | Fly=165.53 | Swaps= 0.0 | TUR= 83.4%
+  tuned_rw              : Total= 1163.51 | Ctrl= 413.51 | Fly=161.17 | Swaps= 0.0 | TUR= 84.6%
+  tuned_mab             : Total= 1166.91 | Ctrl= 416.91 | Fly=164.26 | Swaps= 0.0 | TUR= 83.7%
+  mlp_gru               : Total= 1159.62 | Ctrl= 409.62 | Fly=157.98 | Swaps= 0.0 | TUR= 84.5%
+  v4_zeroshot           : Total= 1157.21 | Ctrl= 407.21 | Fly=155.11 | Swaps= 0.0 | TUR= 85.0%
+  v4_full               : Total= 1157.08 | Ctrl= 407.08 | Fly=155.05 | Swaps= 0.0 | TUR= 84.9%
+  [B3b_Bft56] Pre-verified 100% single-sortie feasibility across 30 maps (0 strawman violations).
+
+=== [B3b_Bft56] Submitting 240 pure-C jobs across 36 workers ===
+  [B3b_Bft56]   24/240 completed (45.3s)
+  [B3b_Bft56]   48/240 completed (90.4s)
+  [B3b_Bft56]   72/240 completed (90.6s)
+  [B3b_Bft56]   96/240 completed (135.6s)
+  [B3b_Bft56]  120/240 completed (180.7s)
+  [B3b_Bft56]  144/240 completed (181.0s)
+  [B3b_Bft56]  168/240 completed (225.9s)
+  [B3b_Bft56]  192/240 completed (271.0s)
+  [B3b_Bft56]  216/240 completed (271.2s)
+  [B3b_Bft56]  240/240 completed (316.2s)
+
+--- B3b_Bft56 Summary (15s Equal Wall-Clock) ---
+  calm_tsalns_in_wind   : Total= 1235.67 | Ctrl= 485.67 | Fly=233.48 | Swaps= 8.9 | TUR= 49.9%
+  author_wind_c         : Total= 1224.02 | Ctrl= 474.02 | Fly=193.81 | Swaps= 0.0 | TUR= 73.0%
+  urs                   : Total= 1168.94 | Ctrl= 418.94 | Fly=166.74 | Swaps= 0.0 | TUR= 83.4%
+  tuned_rw              : Total= 1164.91 | Ctrl= 414.91 | Fly=161.84 | Swaps= 0.0 | TUR= 85.1%
+  tuned_mab             : Total= 1168.60 | Ctrl= 418.60 | Fly=166.44 | Swaps= 0.0 | TUR= 83.9%
+  mlp_gru               : Total= 1161.21 | Ctrl= 411.21 | Fly=159.28 | Swaps= 0.0 | TUR= 85.4%
+  v4_zeroshot           : Total= 1157.53 | Ctrl= 407.53 | Fly=155.85 | Swaps= 0.0 | TUR= 85.2%
+  v4_full               : Total= 1157.77 | Ctrl= 407.77 | Fly=156.02 | Swaps= 0.0 | TUR= 85.4%
+
+=== [B4a Non-Vortex Shear-Jet & Synoptic-Front OOD] Submitting 160 pure-C jobs across 36 workers ===
+  [B4a Non-Vortex Shear-Jet & Synoptic-Front OOD]   16/160 completed (45.3s)
+  [B4a Non-Vortex Shear-Jet & Synoptic-Front OOD]   32/160 completed (45.4s)
+  [B4a Non-Vortex Shear-Jet & Synoptic-Front OOD]   48/160 completed (90.4s)
+  [B4a Non-Vortex Shear-Jet & Synoptic-Front OOD]   64/160 completed (90.5s)
+  [B4a Non-Vortex Shear-Jet & Synoptic-Front OOD]   80/160 completed (135.6s)
+  [B4a Non-Vortex Shear-Jet & Synoptic-Front OOD]   96/160 completed (135.6s)
+  [B4a Non-Vortex Shear-Jet & Synoptic-Front OOD]  112/160 completed (180.7s)
+  [B4a Non-Vortex Shear-Jet & Synoptic-Front OOD]  128/160 completed (180.8s)
+  [B4a Non-Vortex Shear-Jet & Synoptic-Front OOD]  144/160 completed (181.0s)
+  [B4a Non-Vortex Shear-Jet & Synoptic-Front OOD]  160/160 completed (225.9s)
+
+--- B4a Non-Vortex OOD (Shear-Jet & Moving Front, 15s) ---
+  calm_tsalns_in_wind   : Total= 1087.74 | Ctrl= 412.74 | Fly=184.11
+  author_wind_c         : Total= 1112.22 | Ctrl= 437.22 | Fly=171.64
+  urs                   : Total= 1055.11 | Ctrl= 380.11 | Fly=151.69
+  tuned_rw              : Total= 1052.75 | Ctrl= 377.75 | Fly=149.33
+  tuned_mab             : Total= 1054.98 | Ctrl= 379.98 | Fly=151.15
+  mlp_gru               : Total= 1050.57 | Ctrl= 375.57 | Fly=146.95
+  v4_zeroshot           : Total= 1048.06 | Ctrl= 373.06 | Fly=144.43
+  v4_full               : Total= 1048.81 | Ctrl= 373.81 | Fly=145.18
+
+=== [B4b Large-Scale Unseen OOD (N=180..240, 25s)] Submitting 96 pure-C jobs across 36 workers ===
+  [B4b Large-Scale Unseen OOD (N=180..240, 25s)]    9/96 completed (75.3s)
+  [B4b Large-Scale Unseen OOD (N=180..240, 25s)]   18/96 completed (75.4s)
+  [B4b Large-Scale Unseen OOD (N=180..240, 25s)]   27/96 completed (75.4s)
+  [B4b Large-Scale Unseen OOD (N=180..240, 25s)]   36/96 completed (75.5s)
+  [B4b Large-Scale Unseen OOD (N=180..240, 25s)]   45/96 completed (150.5s)
+  [B4b Large-Scale Unseen OOD (N=180..240, 25s)]   54/96 completed (150.5s)
+  [B4b Large-Scale Unseen OOD (N=180..240, 25s)]   63/96 completed (150.6s)
+  [B4b Large-Scale Unseen OOD (N=180..240, 25s)]   72/96 completed (150.8s)
+  [B4b Large-Scale Unseen OOD (N=180..240, 25s)]   81/96 completed (225.7s)
+  [B4b Large-Scale Unseen OOD (N=180..240, 25s)]   90/96 completed (225.8s)
+  [B4b Large-Scale Unseen OOD (N=180..240, 25s)]   96/96 completed (225.9s)
+
+--- B4b Large-Scale OOD (12_180, 14_210, 16_240, 25s) ---
+  calm_tsalns_in_wind   : Total= 1705.25 | Ctrl= 655.25 | Fly=308.87
+  author_wind_c         : Total= 1726.33 | Ctrl= 676.33 | Fly=269.61
+  urs                   : Total= 1628.21 | Ctrl= 578.21 | Fly=232.08
+  tuned_rw              : Total= 1625.46 | Ctrl= 575.46 | Fly=228.99
+  tuned_mab             : Total= 1629.56 | Ctrl= 579.56 | Fly=233.52
+  mlp_gru               : Total= 1617.70 | Ctrl= 567.70 | Fly=222.09
+  v4_zeroshot           : Total= 1615.97 | Ctrl= 565.97 | Fly=220.61
+  v4_full               : Total= 1616.90 | Ctrl= 566.90 | Fly=220.86
+
+[V4.2 Benchmarks DONE] Completed ['b1', 'b2', 'b3', 'b4'] in 2929.9s (2446 total compressed witnesses indexed).
+=== [V4.2-Final] Running Zero-Tolerance Audit, Stats & 300-DPI Figures ===
+V4 GLOBAL AUDIT RECEIPT: {
+  "version": "v4.2",
+  "tolerance": 0.0,
+  "total_witnesses_audited": 2446,
+  "per_suite_counts": {
+    "B1_Calm120": 960,
+    "B2_DensitySweep": 240,
+    "B2_WindHD": 510,
+    "B3a_Bft34": 240,
+    "B3b_Bft56": 240,
+    "B4a_OOD_Wind": 160,
+    "B4b_OOD_Large": 96
+  },
+  "zero_tolerance_errors": [],
+  "all_strictly_feasible": true,
+  "max_coverage_excess_m": -0.13227589946563967,
+  "max_battery_excess": -4.327158934946951e-06,
+  "max_duration_excess_min": -5.803078470874482,
+  "max_cost_parity_diff": 0.0
+}
+Wrote statistical summary -> /root/rivermind-data/wind_rl_lrphsd_v4/results/V4_STATISTICAL_SUMMARY.json
+Gate 6 Operator Pruning Audit: regimes=['Calm', 'W_dyn', 'Bft34', 'Bft56', 'Shear_Front_OOD', 'Large_OOD'] | dead_ops(<1.5% everywhere)=[{'operator': 'L3:Consol', 'max_pct_across_regimes': 1.4457846478926384}, {'operator': 'R4:PhaseDP', 'max_pct_across_regimes': 1.2441144137230093}]
+Generated V4.2 300-DPI publication figures in /root/rivermind-data/wind_rl_lrphsd_v4/figures
+=== [V4.2-Final] ALL STAGES SUCCEEDED! ===

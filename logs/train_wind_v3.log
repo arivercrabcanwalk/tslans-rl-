@@ -1,0 +1,14 @@
+=== Starting Wind-RL v3 Training (threads=8) ===
+[TrainV3 wind=True] Initial D4xPoppy-32 val avg: 1287.398
+[TrainV3 wind=True] step   50/550 | val_d4pop32=1191.156 (best=1191.156) | w_pop=0.12 | lr=0.00100 | 138.8s *BEST*
+[TrainV3 wind=True] step  100/550 | val_d4pop32=1191.862 (best=1191.156) | w_pop=0.38 | lr=0.00096 | 409.8s
+[TrainV3 wind=True] step  150/550 | val_d4pop32=1189.695 (best=1189.695) | w_pop=0.50 | lr=0.00089 | 695.5s *BEST*
+[TrainV3 wind=True] step  200/550 | val_d4pop32=1186.839 (best=1186.839) | w_pop=0.50 | lr=0.00078 | 1010.5s *BEST*
+[TrainV3 wind=True] step  250/550 | val_d4pop32=1184.146 (best=1184.146) | w_pop=0.50 | lr=0.00065 | 1330.6s *BEST*
+[TrainV3 wind=True] step  300/550 | val_d4pop32=1185.668 (best=1184.146) | w_pop=0.50 | lr=0.00051 | 1622.0s
+[TrainV3 wind=True] step  350/550 | val_d4pop32=1183.960 (best=1183.960) | w_pop=0.50 | lr=0.00037 | 1969.0s *BEST*
+[TrainV3 wind=True] step  400/550 | val_d4pop32=1183.123 (best=1183.123) | w_pop=0.50 | lr=0.00024 | 2248.6s *BEST*
+[TrainV3 wind=True] step  450/550 | val_d4pop32=1184.765 (best=1183.123) | w_pop=0.50 | lr=0.00014 | 2592.8s
+[TrainV3 wind=True] step  500/550 | val_d4pop32=1180.500 (best=1180.500) | w_pop=0.50 | lr=0.00008 | 2917.5s *BEST*
+[TrainV3 wind=True] step  550/550 | val_d4pop32=1181.233 (best=1180.500) | w_pop=0.50 | lr=0.00006 | 3249.8s
+=== Completed Wind-RL v3 Training in 3268.1s ===

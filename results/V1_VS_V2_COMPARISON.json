@@ -1,0 +1,35 @@
+{
+  "calm_120": {
+    "pure_rl_v2_mean": 459.4037731560455,
+    "pure_rl_v2_best_mean": 458.950022061694,
+    "rl_tsalns_v2_mean": 455.53741535577944,
+    "rl_tsalns_v2_best_mean": 455.34110899168206,
+    "p2_improveguard_mean": 459.6440210157322,
+    "paper_table1_avg_mean": 457.64916666666664,
+    "paper_table1_best_mean": 456.7366666666667,
+    "p_hyb_v2_lt_p2ig": 1.3655633782951052e-19,
+    "p_hyb_v2_lt_paper": 1.3819523822890454e-15,
+    "pure_rl_v1_mean": 468.5481489441578,
+    "rl_tsalns_v1_mean": 458.01400185759934,
+    "p_pure_v2_lt_v1": 1.2362657967019045e-21,
+    "p_hyb_v2_lt_v1": 9.109901750396316e-19
+  },
+  "wind_hd_30": {
+    "wind_rl_v2_mean": 1173.9027021862023,
+    "wind_rl_tsalns_v2_mean": 1158.0178678876975,
+    "calm_tsalns_w0_mean": 1191.6399903906977,
+    "calm_tsalns_in_wind_mean": 1214.0687601770283,
+    "wind_tsalns_mean": 1191.883225707753,
+    "tur_wind_rl_v2_pct": 76.34017872642278,
+    "tur_wind_rl_tsalns_v2_pct": 81.7625668328363,
+    "true_gust_total_swaps_wind_rl_v2": 0,
+    "true_gust_total_swaps_wind_hyb_v2": 0,
+    "p_wind_rl_v2_lt_wind_tsalns": 1.5739351511001587e-07,
+    "p_wind_rl_v2_lt_calm_tsalns_w0": 9.313225746154785e-10,
+    "p_wind_hyb_v2_lt_calm_tsalns_w0": 9.313225746154785e-10,
+    "wind_rl_v1_mean": 1215.7075153469827,
+    "wind_rl_tsalns_v1_mean": 1173.7883428721136,
+    "p_wind_rl_v2_lt_v1": 9.313225746154785e-10,
+    "p_wind_hyb_v2_lt_v1": 9.313225746154785e-10
+  }
+}

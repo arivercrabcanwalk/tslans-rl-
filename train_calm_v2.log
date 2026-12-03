@@ -1,0 +1,15 @@
+[TrainV2 wind=False] Initial POMO-16 val avg cost: 662.606
+[TrainV2 wind=False] step   50/700 | val_pomo16=614.375 (best=614.375) | lr=0.00150 | 23.7s *BEST*
+[TrainV2 wind=False] step  100/700 | val_pomo16=618.505 (best=614.375) | lr=0.00148 | 53.3s
+[TrainV2 wind=False] step  150/700 | val_pomo16=611.690 (best=611.690) | lr=0.00142 | 88.2s *BEST*
+[TrainV2 wind=False] step  200/700 | val_pomo16=610.544 (best=610.544) | lr=0.00132 | 134.2s *BEST*
+[TrainV2 wind=False] step  250/700 | val_pomo16=609.643 (best=609.643) | lr=0.00119 | 182.5s *BEST*
+[TrainV2 wind=False] step  300/700 | val_pomo16=609.627 (best=609.627) | lr=0.00105 | 230.4s *BEST*
+[TrainV2 wind=False] step  350/700 | val_pomo16=612.733 (best=609.627) | lr=0.00089 | 279.4s
+[TrainV2 wind=False] step  400/700 | val_pomo16=611.124 (best=609.627) | lr=0.00072 | 324.7s
+[TrainV2 wind=False] step  450/700 | val_pomo16=608.811 (best=608.811) | lr=0.00056 | 373.3s *BEST*
+[TrainV2 wind=False] step  500/700 | val_pomo16=609.275 (best=608.811) | lr=0.00041 | 419.2s
+[TrainV2 wind=False] step  550/700 | val_pomo16=607.508 (best=607.508) | lr=0.00029 | 467.3s *BEST*
+[TrainV2 wind=False] step  600/700 | val_pomo16=609.088 (best=607.508) | lr=0.00020 | 515.5s
+[TrainV2 wind=False] step  650/700 | val_pomo16=608.352 (best=607.508) | lr=0.00014 | 561.9s
+[TrainV2 wind=False] step  700/700 | val_pomo16=607.421 (best=607.421) | lr=0.00012 | 607.7s *BEST*

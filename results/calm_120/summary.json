@@ -1,0 +1,13 @@
+{
+  "overall_paper_avg": 457.64916666666664,
+  "overall_p2_improveguard_avg": 459.6440210157322,
+  "overall_calm_rl_avg": 468.5481489441578,
+  "overall_calm_rl_tsalns_avg": 458.01400185759934,
+  "overall_calm_rl_time_s": 1.8056220668709526,
+  "overall_calm_rl_tsalns_time_s": 10.519752670619637,
+  "group_wins_vs_p2ig": 12,
+  "group_wins_vs_paper": 5,
+  "map_wins_vs_p2ig": 120,
+  "wall_seconds_total": 280.61380583792925,
+  "zero_tolerance_feasible_count": 1200
+}

@@ -1,0 +1,8 @@
+{
+  "total_witnesses_audited": 330,
+  "zero_tolerance_errors": [],
+  "all_strictly_feasible": true,
+  "max_coverage_excess_m": -0.13227589946563967,
+  "max_battery_excess": -1.902301564538078e-05,
+  "max_duration_excess_min": -115.19907193615978
+}

@@ -1,0 +1,19 @@
+{
+  "overall_paper_avg": 457.64916666666664,
+  "overall_paper_best": 456.7366666666667,
+  "overall_p2_improveguard_avg": 459.6440210157322,
+  "overall_calm_rl_v1_avg": 468.5481489441578,
+  "overall_calm_rl_v2_avg": 459.4037731560455,
+  "overall_calm_rl_v2_best": 458.950022061694,
+  "overall_calm_rl_tsalns_v1_avg": 458.01400185759934,
+  "overall_calm_rl_tsalns_v2_avg": 455.53741535577944,
+  "overall_calm_rl_tsalns_v2_best": 455.34110899168206,
+  "overall_calm_rl_v2_time_s": 1.525922224338477,
+  "overall_calm_rl_tsalns_v2_time_s": 11.339399418424193,
+  "group_wins_vs_p2ig": 12,
+  "group_wins_vs_paper": 12,
+  "pure_rl_v2_group_wins_vs_p2ig": 6,
+  "map_wins_vs_p2ig": 120,
+  "wall_seconds_total": 293.3381387796253,
+  "zero_tolerance_feasible_runs": 1200
+}

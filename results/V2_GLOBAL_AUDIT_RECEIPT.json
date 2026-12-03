@@ -1,0 +1,9 @@
+{
+  "version": "v2",
+  "total_witnesses_audited": 360,
+  "zero_tolerance_errors": [],
+  "all_strictly_feasible": true,
+  "max_coverage_excess_m": -0.7336775892363221,
+  "max_battery_excess": -2.0032650819179487e-05,
+  "max_duration_excess_min": -100.49740989563753
+}

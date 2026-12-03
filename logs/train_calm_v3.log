@@ -1,0 +1,16 @@
+=== Starting Calm-RL v3 Training (threads=6) ===
+[TrainV3 wind=False] Initial D4xPoppy-32 val avg: 641.695
+[TrainV3 wind=False] step   50/650 | val_d4pop32=622.514 (best=622.514) | w_pop=0.12 | lr=0.00100 | 60.0s *BEST*
+[TrainV3 wind=False] step  100/650 | val_d4pop32=622.406 (best=622.406) | w_pop=0.38 | lr=0.00098 | 158.9s *BEST*
+[TrainV3 wind=False] step  150/650 | val_d4pop32=621.688 (best=621.688) | w_pop=0.50 | lr=0.00093 | 319.5s *BEST*
+[TrainV3 wind=False] step  200/650 | val_d4pop32=621.165 (best=621.165) | w_pop=0.50 | lr=0.00085 | 480.8s *BEST*
+[TrainV3 wind=False] step  250/650 | val_d4pop32=620.448 (best=620.448) | w_pop=0.50 | lr=0.00075 | 655.2s *BEST*
+[TrainV3 wind=False] step  300/650 | val_d4pop32=620.116 (best=620.116) | w_pop=0.50 | lr=0.00064 | 802.0s *BEST*
+[TrainV3 wind=False] step  350/650 | val_d4pop32=619.138 (best=619.138) | w_pop=0.50 | lr=0.00052 | 960.9s *BEST*
+[TrainV3 wind=False] step  400/650 | val_d4pop32=619.997 (best=619.138) | w_pop=0.50 | lr=0.00040 | 1114.5s
+[TrainV3 wind=False] step  450/650 | val_d4pop32=619.248 (best=619.138) | w_pop=0.50 | lr=0.00029 | 1265.8s
+[TrainV3 wind=False] step  500/650 | val_d4pop32=618.496 (best=618.496) | w_pop=0.50 | lr=0.00019 | 1429.4s *BEST*
+[TrainV3 wind=False] step  550/650 | val_d4pop32=618.544 (best=618.496) | w_pop=0.50 | lr=0.00012 | 1565.9s
+[TrainV3 wind=False] step  600/650 | val_d4pop32=617.658 (best=617.658) | w_pop=0.50 | lr=0.00008 | 1717.6s *BEST*
+[TrainV3 wind=False] step  650/650 | val_d4pop32=618.406 (best=617.658) | w_pop=0.50 | lr=0.00006 | 1858.4s
+=== Completed Calm-RL v3 Training in 1863.0s ===
